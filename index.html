@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nandini Patel — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">NP</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text" aria-hidden="true">Finance</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">Nandini<br/><em>Patel</em></h1>
+      <p class="hero-sub">Finance Student · Leader · Problem Solver</p>
+      <div class="hero-cta">
+        <a href="#about" class="btn btn-primary">Explore My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-deco-circle"></div>
+    <div class="hero-deco-dots" aria-hidden="true">
+      <svg width="120" height="120" viewBox="0 0 120 120">
+        <pattern id="dots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1.5" fill="var(--accent)"/>
+        </pattern>
+        <rect width="120" height="120" fill="url(#dots)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Driven by<br/><em>curiosity &amp; ambition</em></h2>
+          <p>I'm a Finance student at Rutgers Business School, graduating May 2029, with a GPA of 3.4. I thrive at the intersection of analytical thinking and collaborative leadership — whether managing inventory at scale or mentoring teammates to podium finishes.</p>
+          <p>Balancing a part-time job, varsity athletics, and a full course load has sharpened my time management and resilience in ways no classroom could replicate.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">3.4</span>
+              <span class="stat-label">GPA at Rutgers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Varsity Sports</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">2</span>
+              <span class="stat-label">Languages</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-inner">
+            <div class="about-avatar">NP</div>
+            <div class="about-details">
+              <div class="detail-item">
+                <span class="detail-icon">🎓</span>
+                <div>
+                  <strong>Rutgers Business School</strong>
+                  <span>B.S. Finance — Class of 2029</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <span class="detail-icon">📍</span>
+                <div>
+                  <strong>Passaic, NJ</strong>
+                  <span>Open to opportunities</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <span class="detail-icon">🌐</span>
+                <div>
+                  <strong>English &amp; Gujarati</strong>
+                  <span>Bilingual</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-label">02 — Experience &amp; Leadership</div>
+      <h2 class="section-title">Where I've<br/><em>made an impact</em></h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-marker">
+            <span class="timeline-dot"></span>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-tag work">Work</span>
+              <span class="timeline-date">Jun 2025 – Present</span>
+            </div>
+            <h3>FC Associate, Delivery Station</h3>
+            <p class="timeline-org">Amazon Fulfillment Center · Carlstadt, NJ</p>
+            <ul class="timeline-bullets">
+              <li>Fulfilled <strong>150+ customer orders/week</strong> with 100% packaging and shipping accuracy</li>
+              <li>Collaborated with a 6-person team to <strong>exceed weekly productivity goals by 15%</strong></li>
+              <li>Managed part-time work while carrying 5 college courses per semester</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-marker">
+            <span class="timeline-dot"></span>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-tag leadership">Leadership</span>
+              <span class="timeline-date">Jan 2023 – May 2025</span>
+            </div>
+            <h3>Vice President, Robotics Club</h3>
+            <p class="timeline-org">Passaic Science &amp; Engineering Academy · Passaic, NJ</p>
+            <ul class="timeline-bullets">
+              <li>Mentored peers on competition strategies, project management &amp; problem-solving</li>
+              <li>Led a 10-member team to <strong>top-3 finishes in 2 competitive events</strong></li>
+              <li>Fostered a creative, collaborative environment for stronger team outcomes</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-marker">
+            <span class="timeline-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-tag athletics">Athletics</span>
+              <span class="timeline-date">Aug 2022 – Jun 2025</span>
+            </div>
+            <h3>Team Captain, Varsity Sports</h3>
+            <p class="timeline-org">Passaic Science &amp; Engineering Academy · Passaic, NJ</p>
+            <ul class="timeline-bullets">
+              <li>Captained <strong>3 varsity teams</strong>, directing warm-ups and drills for coaches and players</li>
+              <li>Consistently ranked among top performers and supported team success in competitions</li>
+              <li>Balanced 3 sports with rigorous coursework, developing elite time management skills</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label">03 — Skills</div>
+      <h2 class="section-title">What I<br/><em>bring to the table</em></h2>
+
+      <div class="skills-grid">
+        <div class="skill-category" data-reveal>
+          <div class="skill-icon">💼</div>
+          <h4>Business & Finance</h4>
+          <div class="skill-tags">
+            <span>Business Fundamentals</span>
+            <span>Financial Analysis</span>
+            <span>Critical Thinking</span>
+          </div>
+        </div>
+        <div class="skill-category" data-reveal>
+          <div class="skill-icon">🤝</div>
+          <h4>Leadership & People</h4>
+          <div class="skill-tags">
+            <span>Team Leadership</span>
+            <span>Mentoring</span>
+            <span>Teamwork</span>
+            <span>Communication</span>
+          </div>
+        </div>
+        <div class="skill-category" data-reveal>
+          <div class="skill-icon">⚡</div>
+          <h4>Execution & Operations</h4>
+          <div class="skill-tags">
+            <span>Time Management</span>
+            <span>Organization</span>
+            <span>Adaptability</span>
+            <span>Problem-Solving</span>
+          </div>
+        </div>
+        <div class="skill-category" data-reveal>
+          <div class="skill-icon">🛠️</div>
+          <h4>Tools & Technology</h4>
+          <div class="skill-tags">
+            <span>Microsoft Excel</span>
+            <span>PowerPoint</span>
+            <span>MIS Coursework</span>
+          </div>
+        </div>
+        <div class="skill-category" data-reveal>
+          <div class="skill-icon">🌐</div>
+          <h4>Languages</h4>
+          <div class="skill-tags">
+            <span>English (Fluent)</span>
+            <span>Gujarati (Fluent)</span>
+          </div>
+        </div>
+        <div class="skill-category highlight-card" data-reveal>
+          <div class="skill-icon">🎯</div>
+          <h4>Education</h4>
+          <div class="skill-tags">
+            <span>Rutgers Business School</span>
+            <span>B.S. Finance</span>
+            <span>GPA 3.4</span>
+            <span>Class of 2029</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-label">04 — Contact</div>
+      <h2 class="section-title">Let's<br/><em>connect</em></h2>
+      <p class="contact-sub">Whether it's an internship, a collaboration, or just a conversation — I'd love to hear from you.</p>
+
+      <div class="contact-grid">
+        <a href="mailto:nandini.patel28@rutgers.edu" class="contact-card">
+          <span class="contact-card-icon">✉️</span>
+          <div>
+            <strong>Email</strong>
+            <span>nandini.patel28@rutgers.edu</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="tel:8623405443" class="contact-card">
+          <span class="contact-card-icon">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <span>(862) 340-5443</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/nandini-patel-38bab5388" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-card-icon">💼</span>
+          <div>
+            <strong>LinkedIn</strong>
+            <span>nandini-patel-38bab5388</span>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <div class="contact-card location-card">
+          <span class="contact-card-icon">📍</span>
+          <div>
+            <strong>Location</strong>
+            <span>Passaic, NJ 07055</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Nandini Patel</span>
+        <span class="footer-copy">© 2025 · Finance Student · Rutgers University</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
